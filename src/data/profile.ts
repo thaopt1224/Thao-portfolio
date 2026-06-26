@@ -25,6 +25,17 @@ export interface Education {
   description: MultilangText;
 }
 
+export interface WorkExperience {
+  id: number;
+  company: MultilangText;
+  role: MultilangText;
+  location: MultilangText;
+  startDate: string;
+  endDate: MultilangText;
+  description: MultilangText;
+  technologies: string[];
+}
+
 export interface Certificate {
   id: number;
   name: MultilangText;
@@ -50,6 +61,7 @@ export interface Profile {
   linkedin: string;
   skills: string[];
   education: Education[];
+  workExperience: WorkExperience[];
   certificates: Certificate[];
   languages: Language[];
   projects: Project[];
@@ -124,6 +136,113 @@ export const profileData: Profile = {
         ja: "ソフトウェア工学専攻",
         zh: "软件工程专业"
       }
+    }
+  ],
+  workExperience: [
+    {
+      id: 1,
+      company: {
+        vi: "Công ty phần mềm tại Việt Nam",
+        en: "Software Company in Vietnam",
+        ja: "ベトナムのソフトウェア会社",
+        zh: "越南软件公司"
+      },
+      role: {
+        vi: "Lập trình viên phát triển ứng dụng di động",
+        en: "Mobile Application Developer",
+        ja: "モバイルアプリ開発エンジニア",
+        zh: "移动应用开发工程师"
+      },
+      location: {
+        vi: "Việt Nam",
+        en: "Vietnam",
+        ja: "ベトナム",
+        zh: "越南"
+      },
+      startDate: "2019",
+      endDate: {
+        vi: "Đầu 2021",
+        en: "Early 2021",
+        ja: "2021年初頭",
+        zh: "2021年初"
+      },
+      description: {
+        vi: "Tốt nghiệp đại học và bắt đầu sự nghiệp phát triển ứng dụng di động. Phát triển app bằng React Native và TypeScript, có kinh nghiệm public ứng dụng lên CH Play và App Store.",
+        en: "Graduated from university and started a career in mobile app development. Built apps with React Native and TypeScript, with experience publishing to Google Play and the App Store.",
+        ja: "大学卒業後、モバイルアプリ開発のキャリアを開始。React NativeとTypeScriptでアプリを開発し、Google PlayとApp Storeへの公開経験あり。",
+        zh: "大学毕业后开始从事移动应用开发，使用 React Native 和 TypeScript 开发应用，并有在 Google Play 和 App Store 上架发布的经验。"
+      },
+      technologies: ["React Native", "TypeScript"]
+    },
+    {
+      id: 2,
+      company: {
+        vi: "Học tiếng Nhật tại Nhật Bản",
+        en: "Japanese Language Study in Japan",
+        ja: "日本での日本語学習",
+        zh: "在日本学习日语"
+      },
+      role: {
+        vi: "Học viên tiếng Nhật",
+        en: "Japanese Language Student",
+        ja: "日本語学習",
+        zh: "日语学习"
+      },
+      location: {
+        vi: "Nhật Bản",
+        en: "Japan",
+        ja: "日本",
+        zh: "日本"
+      },
+      startDate: "2021",
+      endDate: {
+        vi: "03/2023",
+        en: "03/2023",
+        ja: "2023年3月",
+        zh: "2023年3月"
+      },
+      description: {
+        vi: "Sang Nhật Bản học tiếng Nhật, chuẩn bị cho môi trường làm việc và sinh sống tại Nhật.",
+        en: "Moved to Japan to study Japanese, preparing for work and life in a Japanese environment.",
+        ja: "日本に渡り日本語を学び、日本での就労・生活に備える。",
+        zh: "赴日学习日语，为在日本的工作和生活做准备。"
+      },
+      technologies: []
+    },
+    {
+      id: 3,
+      company: {
+        vi: "RK",
+        en: "RK",
+        ja: "RK",
+        zh: "RK"
+      },
+      role: {
+        vi: "BrSE & Developer",
+        en: "BrSE & Developer",
+        ja: "BrSE・開発エンジニア",
+        zh: "BrSE 兼开发工程师"
+      },
+      location: {
+        vi: "Nhật Bản",
+        en: "Japan",
+        ja: "日本",
+        zh: "日本"
+      },
+      startDate: "04/2023",
+      endDate: {
+        vi: "Hiện tại",
+        en: "Present",
+        ja: "現在",
+        zh: "至今"
+      },
+      description: {
+        vi: "Tham gia các dự án sử dụng React Native, Flutter, Java và Vue.js. Đảm nhiệm vai trò vừa BrSE vừa developer, phụ trách từ code, test đến deploy. Từng nhận khen thưởng nhân viên xuất sắc quý 4/2025.",
+        en: "Participated in projects using React Native, Flutter, Java, and Vue.js. Works as both BrSE and developer, responsible from coding and testing through to deployment. Received the Outstanding Employee award for Q4 2025.",
+        ja: "React Native、Flutter、Java、Vue.jsを使用したプロジェクトに参画。BrSEと開発エンジニアの両役を担い、コーディング・テストからデプロイまで担当。2025年第4四半期の優秀社員表彰を受賞。",
+        zh: "参与使用 React Native、Flutter、Java 和 Vue.js 的项目。兼任 BrSE 与开发工程师，负责从编码、测试到部署的完整流程。曾获得 2025 年第四季度优秀员工表彰。"
+      },
+      technologies: ["React Native", "Flutter", "Java", "Vue.js"]
     }
   ],
   certificates: [

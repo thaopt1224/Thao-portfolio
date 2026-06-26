@@ -14,6 +14,7 @@ const resources = {
       about: {
         title: 'Giới Thiệu',
         education: 'Học Vấn',
+        experience: 'Kinh Nghiệm Làm Việc',
         certificates: 'Bằng Cấp & Chứng Chỉ',
         languages: 'Ngoại Ngữ',
         skills: 'Kỹ Năng',
@@ -60,6 +61,7 @@ const resources = {
       about: {
         title: 'About',
         education: 'Education',
+        experience: 'Work Experience',
         certificates: 'Certificates',
         languages: 'Languages',
         skills: 'Skills',
@@ -106,6 +108,7 @@ const resources = {
       about: {
         title: '紹介',
         education: '学歴',
+        experience: '職務経歴',
         certificates: '資格',
         languages: '言語',
         skills: 'スキル',
@@ -152,6 +155,7 @@ const resources = {
       about: {
         title: '关于',
         education: '学历',
+        experience: '工作经历',
         certificates: '证书',
         languages: '语言',
         skills: '技能',

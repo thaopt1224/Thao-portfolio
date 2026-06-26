@@ -1,6 +1,6 @@
 import React from 'react';
 import { Container, Typography, Grid, Paper, Box, Chip } from '@mui/material';
-import { School, Code, CardMembership, Language } from '@mui/icons-material';
+import { School, Code, CardMembership, Language, Work } from '@mui/icons-material';
 import { profileData } from '../data/profile';
 import { useTranslation } from 'react-i18next';
 import AnimatedSection from './AnimatedSection';
@@ -39,6 +39,43 @@ const About: React.FC = () => {
                 <Typography variant="body1">
                   {edu.description[lang]}
                 </Typography>
+              </Paper>
+            </Grid>
+          ))}
+        </Grid>
+      </Box>
+      </AnimatedSection>
+
+      {/* Kinh nghiệm làm việc */}
+      <AnimatedSection direction="right" delay={0.12}>
+      <Box sx={{ mb: 8 }}>
+        <Typography variant="h3" component="h3" gutterBottom sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+          <Work color="primary" />
+          {t('about.experience')}
+        </Typography>
+        <Grid container spacing={3}>
+          {profileData.workExperience.map((exp) => (
+            <Grid item xs={12} key={exp.id}>
+              <Paper sx={{ p: 3 }}>
+                <Typography variant="h5" gutterBottom>
+                  {exp.role[lang]} — {exp.company[lang]}
+                </Typography>
+                <Typography variant="subtitle1" color="primary" gutterBottom>
+                  {exp.location[lang]}
+                </Typography>
+                <Typography variant="body2" color="text.secondary" gutterBottom>
+                  {exp.startDate} - {exp.endDate[lang]}
+                </Typography>
+                <Typography variant="body1" paragraph>
+                  {exp.description[lang]}
+                </Typography>
+                {exp.technologies.length > 0 && (
+                  <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1 }}>
+                    {exp.technologies.map((tech) => (
+                      <Chip key={tech} label={tech} size="small" color="primary" variant="outlined" />
+                    ))}
+                  </Box>
+                )}
               </Paper>
             </Grid>
           ))}
