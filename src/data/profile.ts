@@ -321,6 +321,25 @@ export const profileData: Profile = {
       imageUrl: "https://www.customology.com.au/wp-content/uploads/2019/10/Loyalty-Program-SS.jpg",
       githubUrl: "",
       demoUrl: ""
+    },
+    {
+      id: 6,
+      title: {
+        vi: "Ghi Chú Thần Thông",
+        en: "Ghi Chú Thần Thông",
+        ja: "神ノート",
+        zh: "神通笔记"
+      },
+      description: {
+        vi: "Web app lưu trữ những nội dung thú vị bạn gặp phải, có đăng nhập và quản lý ghi chú cá nhân.",
+        en: "A web app for saving interesting content you come across, with login and personal note management.",
+        ja: "出会った面白い内容を保存できるWebアプリ。ログインと個人メモ管理機能付き。",
+        zh: "用于保存遇到的有趣内容的 Web 应用，支持登录和个人笔记管理。"
+      },
+      technologies: ["React", "Firebase"],
+      imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?w=400&h=200&fit=crop",
+      githubUrl: "",
+      demoUrl: "https://ghi-chu-than-thong.web.app/"
     }
   ]
 }; 

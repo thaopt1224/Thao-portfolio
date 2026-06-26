@@ -3,17 +3,21 @@ import { Container, Typography, Grid, Paper, Box, Chip } from '@mui/material';
 import { School, Code, CardMembership, Language } from '@mui/icons-material';
 import { profileData } from '../data/profile';
 import { useTranslation } from 'react-i18next';
+import AnimatedSection from './AnimatedSection';
 
 const About: React.FC = () => {
   const { t, i18n } = useTranslation();
   const lang = i18n.language as 'vi' | 'en' | 'ja' | 'zh';
   return (
     <Container maxWidth="lg" sx={{ py: 8 }}>
-      <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
-        {t('about.title')}
-      </Typography>
+      <AnimatedSection direction="top">
+        <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
+          {t('about.title')}
+        </Typography>
+      </AnimatedSection>
       
       {/* Học vấn */}
+      <AnimatedSection direction="left" delay={0.1}>
       <Box sx={{ mb: 8 }}>
         <Typography variant="h3" component="h3" gutterBottom sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <School color="primary" />
@@ -40,8 +44,10 @@ const About: React.FC = () => {
           ))}
         </Grid>
       </Box>
+      </AnimatedSection>
 
       {/* Bằng cấp */}
+      <AnimatedSection direction="right" delay={0.15}>
       <Box sx={{ mb: 8 }}>
         <Typography variant="h3" component="h3" gutterBottom sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <CardMembership color="primary" />
@@ -68,8 +74,10 @@ const About: React.FC = () => {
           ))}
         </Grid>
       </Box>
+      </AnimatedSection>
 
       {/* Ngoại ngữ */}
+      <AnimatedSection direction="bottom" delay={0.2}>
       <Box sx={{ mb: 8 }}>
         <Typography variant="h3" component="h3" gutterBottom sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <Language color="primary" />
@@ -97,8 +105,10 @@ const About: React.FC = () => {
           </Grid>
         </Paper>
       </Box>
+      </AnimatedSection>
 
       {/* Kỹ năng */}
+      <AnimatedSection direction="left" delay={0.25}>
       <Box>
         <Typography variant="h3" component="h3" gutterBottom sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <Code color="primary" />
@@ -118,6 +128,7 @@ const About: React.FC = () => {
           </Box>
         </Paper>
       </Box>
+      </AnimatedSection>
     </Container>
   );
 };

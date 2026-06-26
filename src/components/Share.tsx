@@ -3,6 +3,7 @@ import { Container, Typography, Box, Paper, Button, Grid } from '@mui/material';
 import { Share as ShareIcon, QrCode, ContentCopy, CheckCircle } from '@mui/icons-material';
 import { useTranslation } from 'react-i18next';
 import QRCode from 'qrcode';
+import AnimatedSection from './AnimatedSection';
 
 const Share: React.FC = () => {
   const { t } = useTranslation();
@@ -78,12 +79,15 @@ const Share: React.FC = () => {
 
   return (
     <Container maxWidth="md" sx={{ py: 8 }}>
-      <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
-        {t('share.title')}
-      </Typography>
+      <AnimatedSection direction="top">
+        <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
+          {t('share.title')}
+        </Typography>
+      </AnimatedSection>
 
       <Grid container spacing={4} justifyContent="center">
         <Grid item xs={12} md={6}>
+          <AnimatedSection direction="bottom" delay={0.15}>
           <Paper sx={{ p: 4, textAlign: 'center' }}>
             <Typography variant="h5" gutterBottom color="primary" sx={{ mb: 3 }}>
               {t('share.qrTitle')}
@@ -150,6 +154,7 @@ const Share: React.FC = () => {
               </Button>
             </Box>
           </Paper>
+          </AnimatedSection>
         </Grid>
       </Grid>
     </Container>

@@ -4,6 +4,7 @@ import { Email, Phone, LocationOn, GitHub, LinkedIn, Facebook, Instagram, QrCode
 import { profileData } from '../data/profile';
 import { useTranslation } from 'react-i18next';
 import QRCode from 'qrcode';
+import AnimatedSection from './AnimatedSection';
 
 const Contact: React.FC = () => {
   const { t, i18n } = useTranslation();
@@ -73,11 +74,14 @@ END:VCARD`;
 
   return (
     <Container maxWidth="md" sx={{ py: 8 }}>
-      <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
-        {t('contact.title')}
-      </Typography>
+      <AnimatedSection direction="top">
+        <Typography variant="h2" component="h2" gutterBottom color="primary" textAlign="center" sx={{ mb: 6 }}>
+          {t('contact.title')}
+        </Typography>
+      </AnimatedSection>
       
       {/* QR Code Button */}
+      <AnimatedSection direction="bottom" delay={0.1}>
       <Box sx={{ display: 'flex', justifyContent: 'center', mb: 4 }}>
         <Button
           variant="contained"
@@ -89,9 +93,11 @@ END:VCARD`;
           {t('contact.qrCode')}
         </Button>
       </Box>
+      </AnimatedSection>
 
       <Grid container spacing={4}>
         <Grid item xs={12} md={6}>
+          <AnimatedSection direction="left" delay={0.2}>
           <Paper sx={{ p: 3, height: '100%' }}>
             <Typography variant="h5" gutterBottom>
               {t('contact.info')}
@@ -115,8 +121,10 @@ END:VCARD`;
               </Box>
             </Box>
           </Paper>
+          </AnimatedSection>
         </Grid>
         <Grid item xs={12} md={6}>
+          <AnimatedSection direction="right" delay={0.25}>
           <Paper sx={{ p: 3, height: '100%' }}>
             <Typography variant="h5" gutterBottom>
               {t('contact.social')}
@@ -148,6 +156,7 @@ END:VCARD`;
               </Box>
             </Box>
           </Paper>
+          </AnimatedSection>
         </Grid>
       </Grid>
 
