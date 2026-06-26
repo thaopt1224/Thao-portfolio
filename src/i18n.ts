@@ -6,13 +6,13 @@ const resources = {
     translation: {
       header: {
         home: 'Trang chủ',
-        about: 'Nền tảng',
+        about: 'Background',
         projects: 'Dự án',
         contact: 'Liên hệ',
         share: 'Chia sẻ',
       },
       about: {
-        title: 'Nền Tảng',
+        title: 'Background',
         education: 'Học Vấn',
         experience: 'Kinh Nghiệm Làm Việc',
         certificates: 'Bằng Cấp & Chứng Chỉ',
