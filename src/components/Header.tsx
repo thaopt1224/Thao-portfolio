@@ -128,9 +128,9 @@ const Header: React.FC = () => {
           <Button 
             color="inherit" 
             component={Link} 
-            to="/about"
+            to="/background"
             sx={{ 
-              color: isActive('/about') ? 'primary.main' : 'inherit',
+              color: isActive('/background') ? 'primary.main' : 'inherit',
               '&:hover': {
                 color: 'primary.main'
               }

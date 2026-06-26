@@ -6,13 +6,13 @@ const resources = {
     translation: {
       header: {
         home: 'Trang chủ',
-        about: 'Giới thiệu',
+        about: 'Nền tảng',
         projects: 'Dự án',
         contact: 'Liên hệ',
         share: 'Chia sẻ',
       },
       about: {
-        title: 'Giới Thiệu',
+        title: 'Nền Tảng',
         education: 'Học Vấn',
         experience: 'Kinh Nghiệm Làm Việc',
         certificates: 'Bằng Cấp & Chứng Chỉ',
@@ -53,13 +53,13 @@ const resources = {
     translation: {
       header: {
         home: 'Home',
-        about: 'About',
+        about: 'Background',
         projects: 'Projects',
         contact: 'Contact',
         share: 'Share',
       },
       about: {
-        title: 'About',
+        title: 'Background',
         education: 'Education',
         experience: 'Work Experience',
         certificates: 'Certificates',
@@ -100,13 +100,13 @@ const resources = {
     translation: {
       header: {
         home: 'ホーム',
-        about: '紹介',
+        about: '経歴',
         projects: 'プロジェクト',
         contact: '連絡先',
         share: 'シェア',
       },
       about: {
-        title: '紹介',
+        title: '経歴',
         education: '学歴',
         experience: '職務経歴',
         certificates: '資格',
@@ -147,13 +147,13 @@ const resources = {
     translation: {
       header: {
         home: '主页',
-        about: '关于',
+        about: '背景',
         projects: '项目',
         contact: '联系',
         share: '分享',
       },
       about: {
-        title: '关于',
+        title: '背景',
         education: '学历',
         experience: '工作经历',
         certificates: '证书',
