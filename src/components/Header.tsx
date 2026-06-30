@@ -99,11 +99,19 @@ const Header: React.FC = () => {
             <Avatar
               src={avatarImage}
               alt="Thaopt"
+              imgProps={{
+                loading: 'eager',
+                decoding: 'async',
+              }}
               sx={{
                 width: 32,
                 height: 32,
                 border: '2px solid',
                 borderColor: 'primary.main',
+                '& img': {
+                  objectFit: 'cover',
+                  objectPosition: 'center 15%',
+                },
               }}
             />
           )}

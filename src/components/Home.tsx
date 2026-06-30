@@ -160,12 +160,20 @@ const Home: React.FC = () => {
               <Avatar
                 src={avatarImage}
                 alt={profileData.name[lang]}
+                imgProps={{
+                  loading: 'eager',
+                  decoding: 'async',
+                }}
                 sx={{
                   width: { xs: 200, md: 300 },
                   height: { xs: 200, md: 300 },
                   border: '4px solid',
                   borderColor: 'primary.main',
                   boxShadow: '0 0 30px rgba(255, 87, 34, 0.3)',
+                  '& img': {
+                    objectFit: 'cover',
+                    objectPosition: 'center 15%',
+                  },
                 }}
               />
             </MotionBox>
