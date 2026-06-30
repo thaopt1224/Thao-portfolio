@@ -4,7 +4,7 @@ import { GitHub, LinkedIn } from '@mui/icons-material';
 import { profileData } from '../data/profile';
 import { motion } from 'framer-motion';
 import avatarImage from '../assets/avatar.JPG';
-import backgroundImage from '../assets/background.png';
+import backgroundImage from '../assets/background.jpg';
 import { useTranslation } from 'react-i18next';
 
 const MotionBox = motion(Box);

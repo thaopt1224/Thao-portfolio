@@ -10,7 +10,7 @@ const Share: React.FC = () => {
   const [qrCodeUrl, setQrCodeUrl] = useState('');
   const [copied, setCopied] = useState(false);
 
-  const contactUrl = 'https://thaopt1224.github.io/Thao-portfolio/#/contact';
+  const contactUrl = `${window.location.origin}${window.location.pathname}#/contact`;
 
   useEffect(() => {
     generateQRCode();

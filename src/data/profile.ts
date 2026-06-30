@@ -70,7 +70,7 @@ export interface Profile {
 export const profileData: Profile = {
   name: {
     vi: "Phạm Thu Thảo",
-    en: "Thao Pham",
+    en: "ThuThao Pham",
     ja: "ファム・トゥ・タオ",
     zh: "Pham Thu Thao" //"范秋草"
   },
@@ -136,6 +136,35 @@ export const profileData: Profile = {
         ja: "ソフトウェア工学専攻",
         zh: "软件工程专业"
       }
+    },
+    {
+      id: 2,
+      school: {
+        vi: "Học tiếng Nhật tại Nhật Bản",
+        en: "Japanese Language Study in Japan",
+        ja: "日本での日本語学習",
+        zh: "在日本学习日语"
+      },
+      degree: {
+        vi: "Học viên tiếng Nhật",
+        en: "Japanese Language Student",
+        ja: "日本語学習",
+        zh: "日语学习"
+      },
+      field: {
+        vi: "Nhật Bản",
+        en: "Japan",
+        ja: "日本",
+        zh: "日本"
+      },
+      startDate: "2021",
+      endDate: "03/2023",
+      description: {
+        vi: "Sang Nhật Bản học tiếng Nhật, chuẩn bị cho môi trường làm việc và sinh sống tại Nhật.",
+        en: "Moved to Japan to study Japanese, preparing for work and life in a Japanese environment.",
+        ja: "日本に渡り日本語を学び、日本での就労・生活に備える。",
+        zh: "赴日学习日语，为在日本的工作和生活做准备。"
+      }
     }
   ],
   workExperience: [
@@ -176,41 +205,6 @@ export const profileData: Profile = {
     },
     {
       id: 2,
-      company: {
-        vi: "Học tiếng Nhật tại Nhật Bản",
-        en: "Japanese Language Study in Japan",
-        ja: "日本での日本語学習",
-        zh: "在日本学习日语"
-      },
-      role: {
-        vi: "Học viên tiếng Nhật",
-        en: "Japanese Language Student",
-        ja: "日本語学習",
-        zh: "日语学习"
-      },
-      location: {
-        vi: "Nhật Bản",
-        en: "Japan",
-        ja: "日本",
-        zh: "日本"
-      },
-      startDate: "2021",
-      endDate: {
-        vi: "03/2023",
-        en: "03/2023",
-        ja: "2023年3月",
-        zh: "2023年3月"
-      },
-      description: {
-        vi: "Sang Nhật Bản học tiếng Nhật, chuẩn bị cho môi trường làm việc và sinh sống tại Nhật.",
-        en: "Moved to Japan to study Japanese, preparing for work and life in a Japanese environment.",
-        ja: "日本に渡り日本語を学び、日本での就労・生活に備える。",
-        zh: "赴日学习日语，为在日本的工作和生活做准备。"
-      },
-      technologies: []
-    },
-    {
-      id: 3,
       company: {
         vi: "RK",
         en: "RK",
@@ -444,8 +438,8 @@ export const profileData: Profile = {
     {
       id: 6,
       title: {
-        vi: "Ghi Chú Thần Thông",
-        en: "Ghi Chú Thần Thông",
+        vi: "Vô Hạn Ghi Chú",
+        en: "Vô Hạn Ghi Chú",
         ja: "神ノート",
         zh: "神通笔记"
       },
@@ -458,7 +452,7 @@ export const profileData: Profile = {
       technologies: ["React", "Firebase"],
       imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?w=400&h=200&fit=crop",
       githubUrl: "",
-      demoUrl: "https://ghi-chu-than-thong.web.app/"
+      demoUrl: "https://vo-han-ghi-chu.web.app/"
     }
   ]
 }; 
