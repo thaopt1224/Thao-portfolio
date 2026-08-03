@@ -287,36 +287,19 @@ export const profileData: Profile = {
     {
       id: 3,
       name: {
-        vi: "Chứng chỉ Lập trình viên AWS DVA-C02",
-        en: "Amazon Web Services Certified Developer Certification DVA-C02",
-        ja: "AWS認定開発者資格 DVA-C02",
-        zh: "亚马逊云开发者认证 DVA-C02"
+        vi: "Khóa học Java",
+        en: "Java Course",
+        ja: "Javaコース",
+        zh: "Java课程"
       },
       issuer: {
-        vi: "Amazon Web Services",
-        en: "Amazon Web Services",
-        ja: "Amazon Web Services",
-        zh: "Amazon Web Services"
+        vi: "Sololearn",
+        en: "Sololearn",
+        ja: "Sololearn",
+        zh: "Sololearn"
       },
-      date: "2025",
+      date: "2024",
       description: {
-        vi: "-",
-        en: "-",
-        ja: "-",
-        zh: "-"
-      }
-    }
-  ],
-  languages: [
-    {
-      name: {
-        vi: "Tiếng Anh",
-        en: "English",
-        ja: "英語",
-        zh: "英语"
-      },
-      level: "TOEIC 990",
-      certificate: {
         vi: "-",
         en: "-",
         ja: "-",
@@ -324,18 +307,79 @@ export const profileData: Profile = {
       }
     },
     {
+      id: 4,
+      name: {
+        vi: "Khóa Claude",
+        en: "Claude Learning Path",
+        ja: "Claude ラーニングパス",
+        zh: "Claude 学习路径"
+      },
+      issuer: {
+        vi: "Anthropic",
+        en: "Anthropic",
+        ja: "Anthropic",
+        zh: "Anthropic"
+      },
+      date: "2026",
+      description: {
+        vi: "-",
+        en: "-",
+        ja: "-",
+        zh: "-"
+      }
+    },
+    // {
+    //   id: 5,
+    //   name: {
+    //     vi: "Chứng chỉ Lập trình viên AWS DVA-C02",
+    //     en: "Amazon Web Services Certified Developer Certification DVA-C02",
+    //     ja: "AWS認定開発者資格 DVA-C02",
+    //     zh: "亚马逊云开发者认证 DVA-C02"
+    //   },
+    //   issuer: {
+    //     vi: "Amazon Web Services",
+    //     en: "Amazon Web Services",
+    //     ja: "Amazon Web Services",
+    //     zh: "Amazon Web Services"
+    //   },
+    //   date: "2025",
+    //   description: {
+    //     vi: "-",
+    //     en: "-",
+    //     ja: "-",
+    //     zh: "-"
+    //   }
+    // }
+  ],
+  languages: [
+    {
       name: {
         vi: "Tiếng Nhật",
         en: "Japanese",
         ja: "日本語",
         zh: "日语"
       },
-      level: "N2",
+      level: "JLPT N2",
       certificate: {
-        vi: "JLPT N2",
-        en: "JLPT N2",
-        ja: "JLPT N2",
-        zh: "JLPT N2"
+        vi: "",
+        en: "",
+        ja: "",
+        zh: ""
+      }
+    },
+    {
+      name: {
+        vi: "Tiếng Trung",
+        en: "Chinese",
+        ja: "中国語",
+        zh: "中文"
+      },
+      level: "HSK 3",
+      certificate: {
+        vi: "",
+        en: "",
+        ja: "",
+        zh: ""
       }
     }
   ],
