@@ -34,7 +34,8 @@
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
-    "deploy:firebase": "npm run build && firebase deploy --only hosting"
+    "deploy:firebase": "npm run build && firebase deploy --only hosting",
+    "build:standalone": "node scripts/build-standalone.js"
   },
   "eslintConfig": {
     "extends": [
